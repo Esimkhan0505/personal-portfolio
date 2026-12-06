@@ -1,0 +1,92 @@
+[
+  [
+    "TC01",
+    "Home loads with title",
+    "PASS"
+  ],
+  [
+    "TC02",
+    "All anchor targets exist",
+    "PASS"
+  ],
+  [
+    "TC03",
+    "Work section reachable by scrolling",
+    "FAIL: "
+  ],
+  [
+    "TC04",
+    "Language kk",
+    "PASS"
+  ],
+  [
+    "TC05",
+    "Language ru",
+    "PASS"
+  ],
+  [
+    "TC06",
+    "Language en",
+    "PASS"
+  ],
+  [
+    "TC07",
+    "All locale keys match and are populated",
+    "PASS"
+  ],
+  [
+    "TC08",
+    "Language writes preference to simulated storage",
+    "PASS"
+  ],
+  [
+    "TC09",
+    "Desktop fits viewport",
+    "PASS"
+  ],
+  [
+    "TC10",
+    "Mobile fits viewport in all languages",
+    "PASS"
+  ],
+  [
+    "TC11",
+    "Empty form validation",
+    "PASS"
+  ],
+  [
+    "TC12",
+    "Valid draft no execution or network send",
+    "PASS"
+  ],
+  [
+    "TC13",
+    "Status is localized after switching",
+    "PASS"
+  ],
+  [
+    "TC14",
+    "Keyboard skip link focused",
+    "PASS"
+  ],
+  [
+    "TC15",
+    "Label and semantic landmarks",
+    "PASS"
+  ],
+  [
+    "TC16",
+    "No JavaScript errors",
+    "PASS"
+  ],
+  [
+    "TC17",
+    "Unconfigured email safely hidden",
+    "PASS"
+  ],
+  [
+    "TC18",
+    "Unavailable storage graceful fallback",
+    "PASS"
+  ]
+]

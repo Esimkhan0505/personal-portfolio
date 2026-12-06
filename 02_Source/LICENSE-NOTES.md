@@ -1,0 +1,1 @@
+The HTML, CSS, JavaScript, diagrams and graphic were generated for this project with AI assistance. No external photographs, icon libraries, templates or fonts are bundled; the visual uses CSS and system fonts. No third-party component licenses are required for bundled assets. The student should choose a source license for any public repository after reviewing the files.

@@ -1,0 +1,12 @@
+@startuml
+component "index.html" as HTML
+component "style.css" as CSS
+component "app.js" as APP
+component "content.js" as DATA
+database "Browser localStorage" as STORE
+HTML --> CSS : layout
+HTML --> APP : events
+APP --> DATA : content
+APP --> HTML : render
+APP --> STORE : language preference
+@enduml

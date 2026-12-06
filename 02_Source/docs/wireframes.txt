@@ -1,0 +1,13 @@
+DESKTOP                         MOBILE
++------------------------+      +----------------+
+| Brand | Nav | KK RU EN |      | Brand  KK RU EN|
++------------------------+      | Navigation     |
+| Intro      | Graphic   |      | Intro + CTA    |
+| CTA        |           |      | Graphic        |
++------------------------+      | Education card |
+| Education | School     |      | School card    |
+| Learning  | Project    |      | Learning card  |
+| Interests | Plans      |      | Project card   |
+| Contact draft          |      | Interests/plans|
+| Footer                 |      | Contact/footer |
++------------------------+      +----------------+

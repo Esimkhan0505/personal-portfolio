@@ -1,0 +1,6 @@
+Home (index.html)
+  #education — University and previous school
+  #work — Learning and projects
+  #life — Interests, achievements and future plans
+  #contact — Contact draft and privacy
+  Global language selector: KK / RU / EN; no separate routes.

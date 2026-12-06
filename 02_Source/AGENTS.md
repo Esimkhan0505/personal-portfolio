@@ -1,0 +1,2 @@
+# Repository instructions
+Scope: a static, responsive, multilingual KBTU portfolio, with no backend or authentication. Never invent personal claims or add secrets. Use semantic HTML, plain CSS, JavaScript and UTF-8. Keep locale keys identical, text in content.js, and render user content as text. No external dependencies. Use the local server and tests in README; check all 3 languages, desktop/mobile, navigation, keyboard, form and storage failure. Do not claim public deployment or manual tests without evidence.

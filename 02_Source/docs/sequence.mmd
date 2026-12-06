@@ -1,0 +1,12 @@
+sequenceDiagram
+  actor Visitor
+  participant UI as Portfolio UI
+  participant JS as Language controller
+  participant Data as Translation dictionary
+  participant Storage as Local storage
+  Visitor->>UI: Select language
+  UI->>JS: setLanguage(code)
+  JS->>Data: Read matching dictionary
+  Data-->>JS: Localized labels and content
+  JS->>UI: Update text, metadata and language
+  JS->>Storage: Save preference (optional)
