@@ -4,8 +4,8 @@ Static three-language personal portfolio. No build dependencies or database.
 ## Run
 `python -m http.server 8000 --directory site` then open http://localhost:8000.
 
-## Personalize before publishing
-Edit all three dictionaries and the public email in `site/content.js`; confirm name, KBTU major, school, interests, achievements, activities and plans. Do not use private identifiers. If desired add a verified public project link. The form prepares a local draft; it does not transmit data. Review translations personally.
+## Public profile
+The three translations use the first name Yessimkhan and a public GitHub profile. The school name is withheld and unverified study focus, interests and goals are explicitly illustrative. Confirm or replace these details before final submission. Do not publish private identifiers. The form prepares a local draft and does not send it.
 
 ## Deploy
 Upload the four files inside `site/` to InfinityFree `htdocs/`. Enable HTTPS, test the actual public URL, and update the report/demo file. Do not upload docs or tests to htdocs. No credentials are included.

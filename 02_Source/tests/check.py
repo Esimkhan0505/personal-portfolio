@@ -33,6 +33,6 @@ with sync_playwright() as pw:
     keyboard_page=browser.new_page(); load(keyboard_page); keyboard_page.keyboard.press('Tab'); check('TC14','Keyboard skip link focused',lambda:keyboard_page.evaluate('document.activeElement.className')=='skip')
     check('TC15','Label and semantic landmarks',lambda:page.locator('label[for=message]').count()==1 and page.locator('main').count()==1 and page.locator('nav').count()==1)
     check('TC16','No JavaScript errors',lambda:not errors)
-    check('TC17','Unconfigured email safely hidden',lambda:page.locator('#contactLink').is_hidden())
+    check('TC17','Public GitHub contact is visible',lambda:page.locator('#contactLink').is_visible() and page.locator('#contactLink').get_attribute('href')=='https://github.com/Esimkhan0505')
     context=browser.new_context(); p=context.new_page(); load(p,blocked=True); p.locator('button[data-lang=ru]').click(); check('TC18','Unavailable storage graceful fallback',lambda:p.locator('html').get_attribute('lang')=='ru'); browser.close()
 (OUT/'results.json').write_text(json.dumps(results,indent=2),encoding='utf-8'); print(*results,sep='\n')

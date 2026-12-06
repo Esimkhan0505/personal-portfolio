@@ -14,10 +14,9 @@ function setLanguage(value) {
   document.querySelectorAll('[data-key]').forEach(el => el.textContent = t[el.dataset.key]);
   buttons.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
   const link = document.getElementById('contactLink');
-  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(profile.email)) {
-    link.href = 'mailto:' + profile.email; link.textContent = t.email; link.hidden = false;
-    document.querySelector('[data-key=contactText]').hidden = true;
-  }
+  link.href = profile.github;
+  link.textContent = t.email;
+  link.hidden = false;
   status.textContent = result ? t[result] : '';
   try { localStorage.setItem('portfolio-language',lang); } catch (_) { /* storage unavailable */ }
 }
